@@ -1,0 +1,634 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		260EE5622D55001B00F2895A /* WaterBalanceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260EE5612D55001B00F2895A /* WaterBalanceApp.swift */; };
+		260EE5662D55002200F2895A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 260EE5652D55002200F2895A /* Assets.xcassets */; };
+		260EE5692D55002200F2895A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 260EE5682D55002200F2895A /* Preview Assets.xcassets */; };
+		260EE5732D55002300F2895A /* WaterBalanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260EE5722D55002300F2895A /* WaterBalanceTests.swift */; };
+		260EE57D2D55002300F2895A /* WaterBalanceUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260EE57C2D55002300F2895A /* WaterBalanceUITests.swift */; };
+		260EE57F2D55002300F2895A /* WaterBalanceUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260EE57E2D55002300F2895A /* WaterBalanceUITestsLaunchTests.swift */; };
+		260EE58C2D5500E600F2895A /* Question1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260EE58B2D5500E600F2895A /* Question1.swift */; };
+		260EE58E2D5500F000F2895A /* Question2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260EE58D2D5500F000F2895A /* Question2.swift */; };
+		260EE5902D5500FD00F2895A /* Question3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260EE58F2D5500FD00F2895A /* Question3.swift */; };
+		264E25E12D5D07DA00580C0F /* TabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 264E25E02D5D07DA00580C0F /* TabBar.swift */; };
+		267AA8BE2D5B90BD0084E314 /* AddWater.swift in Sources */ = {isa = PBXBuildFile; fileRef = 267AA8BD2D5B90BD0084E314 /* AddWater.swift */; };
+		267AA8C02D5BAC0A0084E314 /* Tabs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 267AA8BF2D5BAC0A0084E314 /* Tabs.swift */; };
+		267AA8C22D5CA5060084E314 /* Q1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 267AA8C12D5CA5060084E314 /* Q1.swift */; };
+		267AA8C42D5CA51A0084E314 /* Q2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 267AA8C32D5CA51A0084E314 /* Q2.swift */; };
+		267AA8C62D5CA5230084E314 /* Q3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 267AA8C52D5CA5230084E314 /* Q3.swift */; };
+		26A2F8FE2D59E66200FF0839 /* Main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26A2F8FD2D59E66200FF0839 /* Main.swift */; };
+		26A2F9002D59E66E00FF0839 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26A2F8FF2D59E66E00FF0839 /* Settings.swift */; };
+		26A2F9022D59E67E00FF0839 /* History.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26A2F9012D59E67E00FF0839 /* History.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		260EE56F2D55002300F2895A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 260EE5562D55001A00F2895A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 260EE55D2D55001B00F2895A;
+			remoteInfo = WaterBalance;
+		};
+		260EE5792D55002300F2895A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 260EE5562D55001A00F2895A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 260EE55D2D55001B00F2895A;
+			remoteInfo = WaterBalance;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		260EE55E2D55001B00F2895A /* WaterBalance.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WaterBalance.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		260EE5612D55001B00F2895A /* WaterBalanceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterBalanceApp.swift; sourceTree = "<group>"; };
+		260EE5652D55002200F2895A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		260EE5682D55002200F2895A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		260EE56E2D55002300F2895A /* WaterBalanceTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WaterBalanceTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		260EE5722D55002300F2895A /* WaterBalanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterBalanceTests.swift; sourceTree = "<group>"; };
+		260EE5782D55002300F2895A /* WaterBalanceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WaterBalanceUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		260EE57C2D55002300F2895A /* WaterBalanceUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterBalanceUITests.swift; sourceTree = "<group>"; };
+		260EE57E2D55002300F2895A /* WaterBalanceUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterBalanceUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		260EE58B2D5500E600F2895A /* Question1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question1.swift; sourceTree = "<group>"; };
+		260EE58D2D5500F000F2895A /* Question2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question2.swift; sourceTree = "<group>"; };
+		260EE58F2D5500FD00F2895A /* Question3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question3.swift; sourceTree = "<group>"; };
+		264E25E02D5D07DA00580C0F /* TabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBar.swift; sourceTree = "<group>"; };
+		267AA8BD2D5B90BD0084E314 /* AddWater.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddWater.swift; sourceTree = "<group>"; };
+		267AA8BF2D5BAC0A0084E314 /* Tabs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tabs.swift; sourceTree = "<group>"; };
+		267AA8C12D5CA5060084E314 /* Q1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Q1.swift; sourceTree = "<group>"; };
+		267AA8C32D5CA51A0084E314 /* Q2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Q2.swift; sourceTree = "<group>"; };
+		267AA8C52D5CA5230084E314 /* Q3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Q3.swift; sourceTree = "<group>"; };
+		26A2F8FD2D59E66200FF0839 /* Main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Main.swift; sourceTree = "<group>"; };
+		26A2F8FF2D59E66E00FF0839 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		26A2F9012D59E67E00FF0839 /* History.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = History.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		260EE55B2D55001B00F2895A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		260EE56B2D55002300F2895A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		260EE5752D55002300F2895A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		260EE5552D55001A00F2895A = {
+			isa = PBXGroup;
+			children = (
+				260EE5602D55001B00F2895A /* WaterBalance */,
+				260EE5712D55002300F2895A /* WaterBalanceTests */,
+				260EE57B2D55002300F2895A /* WaterBalanceUITests */,
+				260EE55F2D55001B00F2895A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		260EE55F2D55001B00F2895A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				260EE55E2D55001B00F2895A /* WaterBalance.app */,
+				260EE56E2D55002300F2895A /* WaterBalanceTests.xctest */,
+				260EE5782D55002300F2895A /* WaterBalanceUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		260EE5602D55001B00F2895A /* WaterBalance */ = {
+			isa = PBXGroup;
+			children = (
+				260EE5612D55001B00F2895A /* WaterBalanceApp.swift */,
+				260EE58B2D5500E600F2895A /* Question1.swift */,
+				260EE58D2D5500F000F2895A /* Question2.swift */,
+				260EE58F2D5500FD00F2895A /* Question3.swift */,
+				267AA8BF2D5BAC0A0084E314 /* Tabs.swift */,
+				264E25E02D5D07DA00580C0F /* TabBar.swift */,
+				26A2F8FD2D59E66200FF0839 /* Main.swift */,
+				267AA8BD2D5B90BD0084E314 /* AddWater.swift */,
+				26A2F8FF2D59E66E00FF0839 /* Settings.swift */,
+				267AA8C12D5CA5060084E314 /* Q1.swift */,
+				267AA8C32D5CA51A0084E314 /* Q2.swift */,
+				267AA8C52D5CA5230084E314 /* Q3.swift */,
+				26A2F9012D59E67E00FF0839 /* History.swift */,
+				260EE5652D55002200F2895A /* Assets.xcassets */,
+				260EE5672D55002200F2895A /* Preview Content */,
+			);
+			path = WaterBalance;
+			sourceTree = "<group>";
+		};
+		260EE5672D55002200F2895A /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				260EE5682D55002200F2895A /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		260EE5712D55002300F2895A /* WaterBalanceTests */ = {
+			isa = PBXGroup;
+			children = (
+				260EE5722D55002300F2895A /* WaterBalanceTests.swift */,
+			);
+			path = WaterBalanceTests;
+			sourceTree = "<group>";
+		};
+		260EE57B2D55002300F2895A /* WaterBalanceUITests */ = {
+			isa = PBXGroup;
+			children = (
+				260EE57C2D55002300F2895A /* WaterBalanceUITests.swift */,
+				260EE57E2D55002300F2895A /* WaterBalanceUITestsLaunchTests.swift */,
+			);
+			path = WaterBalanceUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		260EE55D2D55001B00F2895A /* WaterBalance */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 260EE5822D55002300F2895A /* Build configuration list for PBXNativeTarget "WaterBalance" */;
+			buildPhases = (
+				260EE55A2D55001B00F2895A /* Sources */,
+				260EE55B2D55001B00F2895A /* Frameworks */,
+				260EE55C2D55001B00F2895A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WaterBalance;
+			productName = WaterBalance;
+			productReference = 260EE55E2D55001B00F2895A /* WaterBalance.app */;
+			productType = "com.apple.product-type.application";
+		};
+		260EE56D2D55002300F2895A /* WaterBalanceTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 260EE5852D55002300F2895A /* Build configuration list for PBXNativeTarget "WaterBalanceTests" */;
+			buildPhases = (
+				260EE56A2D55002300F2895A /* Sources */,
+				260EE56B2D55002300F2895A /* Frameworks */,
+				260EE56C2D55002300F2895A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				260EE5702D55002300F2895A /* PBXTargetDependency */,
+			);
+			name = WaterBalanceTests;
+			productName = WaterBalanceTests;
+			productReference = 260EE56E2D55002300F2895A /* WaterBalanceTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		260EE5772D55002300F2895A /* WaterBalanceUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 260EE5882D55002300F2895A /* Build configuration list for PBXNativeTarget "WaterBalanceUITests" */;
+			buildPhases = (
+				260EE5742D55002300F2895A /* Sources */,
+				260EE5752D55002300F2895A /* Frameworks */,
+				260EE5762D55002300F2895A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				260EE57A2D55002300F2895A /* PBXTargetDependency */,
+			);
+			name = WaterBalanceUITests;
+			productName = WaterBalanceUITests;
+			productReference = 260EE5782D55002300F2895A /* WaterBalanceUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		260EE5562D55001A00F2895A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1320;
+				LastUpgradeCheck = 1320;
+				TargetAttributes = {
+					260EE55D2D55001B00F2895A = {
+						CreatedOnToolsVersion = 13.2.1;
+					};
+					260EE56D2D55002300F2895A = {
+						CreatedOnToolsVersion = 13.2.1;
+						TestTargetID = 260EE55D2D55001B00F2895A;
+					};
+					260EE5772D55002300F2895A = {
+						CreatedOnToolsVersion = 13.2.1;
+						TestTargetID = 260EE55D2D55001B00F2895A;
+					};
+				};
+			};
+			buildConfigurationList = 260EE5592D55001A00F2895A /* Build configuration list for PBXProject "WaterBalance" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 260EE5552D55001A00F2895A;
+			productRefGroup = 260EE55F2D55001B00F2895A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				260EE55D2D55001B00F2895A /* WaterBalance */,
+				260EE56D2D55002300F2895A /* WaterBalanceTests */,
+				260EE5772D55002300F2895A /* WaterBalanceUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		260EE55C2D55001B00F2895A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				260EE5692D55002200F2895A /* Preview Assets.xcassets in Resources */,
+				260EE5662D55002200F2895A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		260EE56C2D55002300F2895A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		260EE5762D55002300F2895A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		260EE55A2D55001B00F2895A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				26A2F9002D59E66E00FF0839 /* Settings.swift in Sources */,
+				26A2F8FE2D59E66200FF0839 /* Main.swift in Sources */,
+				26A2F9022D59E67E00FF0839 /* History.swift in Sources */,
+				267AA8C22D5CA5060084E314 /* Q1.swift in Sources */,
+				260EE58E2D5500F000F2895A /* Question2.swift in Sources */,
+				260EE5902D5500FD00F2895A /* Question3.swift in Sources */,
+				267AA8C02D5BAC0A0084E314 /* Tabs.swift in Sources */,
+				267AA8C42D5CA51A0084E314 /* Q2.swift in Sources */,
+				267AA8BE2D5B90BD0084E314 /* AddWater.swift in Sources */,
+				264E25E12D5D07DA00580C0F /* TabBar.swift in Sources */,
+				260EE5622D55001B00F2895A /* WaterBalanceApp.swift in Sources */,
+				260EE58C2D5500E600F2895A /* Question1.swift in Sources */,
+				267AA8C62D5CA5230084E314 /* Q3.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		260EE56A2D55002300F2895A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				260EE5732D55002300F2895A /* WaterBalanceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		260EE5742D55002300F2895A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				260EE57D2D55002300F2895A /* WaterBalanceUITests.swift in Sources */,
+				260EE57F2D55002300F2895A /* WaterBalanceUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		260EE5702D55002300F2895A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 260EE55D2D55001B00F2895A /* WaterBalance */;
+			targetProxy = 260EE56F2D55002300F2895A /* PBXContainerItemProxy */;
+		};
+		260EE57A2D55002300F2895A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 260EE55D2D55001B00F2895A /* WaterBalance */;
+			targetProxy = 260EE5792D55002300F2895A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		260EE5802D55002300F2895A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		260EE5812D55002300F2895A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		260EE5832D55002300F2895A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WaterBalance/Preview Content\"";
+				DEVELOPMENT_TEAM = K5784VRT4P;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = boom.WaterBalance;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		260EE5842D55002300F2895A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WaterBalance/Preview Content\"";
+				DEVELOPMENT_TEAM = K5784VRT4P;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = boom.WaterBalance;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		260EE5862D55002300F2895A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K5784VRT4P;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = boom.WaterBalanceTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WaterBalance.app/WaterBalance";
+			};
+			name = Debug;
+		};
+		260EE5872D55002300F2895A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K5784VRT4P;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = boom.WaterBalanceTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WaterBalance.app/WaterBalance";
+			};
+			name = Release;
+		};
+		260EE5892D55002300F2895A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K5784VRT4P;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = boom.WaterBalanceUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WaterBalance;
+			};
+			name = Debug;
+		};
+		260EE58A2D55002300F2895A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K5784VRT4P;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = boom.WaterBalanceUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WaterBalance;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		260EE5592D55001A00F2895A /* Build configuration list for PBXProject "WaterBalance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				260EE5802D55002300F2895A /* Debug */,
+				260EE5812D55002300F2895A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		260EE5822D55002300F2895A /* Build configuration list for PBXNativeTarget "WaterBalance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				260EE5832D55002300F2895A /* Debug */,
+				260EE5842D55002300F2895A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		260EE5852D55002300F2895A /* Build configuration list for PBXNativeTarget "WaterBalanceTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				260EE5862D55002300F2895A /* Debug */,
+				260EE5872D55002300F2895A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		260EE5882D55002300F2895A /* Build configuration list for PBXNativeTarget "WaterBalanceUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				260EE5892D55002300F2895A /* Debug */,
+				260EE58A2D55002300F2895A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 260EE5562D55001A00F2895A /* Project object */;
+}
